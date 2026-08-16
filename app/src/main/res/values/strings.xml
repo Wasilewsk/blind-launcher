@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Blind Launcher</string>
+    <string name="home">Home</string>
+    <string name="app_library">App Library</string>
+    <string name="back">Back</string>
+
+    <string name="edit_mode">Edit</string>
+    <string name="done">Done</string>
+    <string name="edit_mode_hint">Edit mode. Tap an app for actions, or tap Done when finished.</string>
+
+    <!-- Pager strip / pages section -->
+    <string name="page_of">Page %1$d / %2$d</string>
+    <string name="page_description">Page %1$d of %2$d</string>
+    <string name="page_switcher_description">Page %1$d of %2$d. Swipe up or down with two fingers to change page.</string>
+    <string name="page_announcement">Page %1$d of %2$d</string>
+    <string name="action_next_page">Next page</string>
+    <string name="action_previous_page">Previous page</string>
+
+    <string name="no_apps">No apps yet</string>
+    <string name="library_empty">No apps installed</string>
+
+    <!-- Edit actions -->
+    <string name="action_open">Open</string>
+    <string name="action_move">Move to page…</string>
+    <string name="action_remove">Remove from Home</string>
+    <string name="action_add">Add to Home</string>
+    <string name="action_info">App info</string>
+    <string name="action_uninstall">Uninstall</string>
+    <string name="action_pin">Pin to dock</string>
+    <string name="action_unpin">Unpin from dock</string>
+    <string name="dock_label">Dock</string>
+    <string name="dock_full">Dock is full. Unpin an app first.</string>
+
+    <string name="move_to_page_title">Move %1$s to page</string>
+    <string name="new_page">New page</string>
+
+    <string name="removed_from_home">Removed from Home. Find it in the App Library.</string>
+    <string name="added_to_home">Added to Home.</string>
+    <string name="app_unavailable">Could not open %1$s.</string>
+
+    <!-- Accessibility content descriptions -->
+    <string name="app_open_content">%1$s</string>
+    <string name="app_edit_content">%1$s. Edit mode. Activate for actions.</string>
+    <string name="hidden_suffix">hidden from Home</string>
+</resources>
